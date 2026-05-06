@@ -1,0 +1,10 @@
+/* CONTOH YANG BENAR: Langsung ke aturannya */
+body {
+    font-family: 'Times New Roman', serif;
+    background-color: #f4f7f6;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
